@@ -48,3 +48,4 @@
 /Users/hmt/Desktop/MB_Kur_graph/MB_Kur_graph/obj/Debug/net10.0/MB_Kur_graph.pdb
 /Users/hmt/Desktop/MB_Kur_graph/MB_Kur_graph/obj/Debug/net10.0/MB_Kur_graph.genruntimeconfig.cache
 /Users/hmt/Desktop/MB_Kur_graph/MB_Kur_graph/obj/Debug/net10.0/ref/MB_Kur_graph.dll
+/Users/hmt/Desktop/MB_Kur_graph/MB_Kur_graph/obj/Debug/net10.0/MB_Kur_graph.sourcelink.json

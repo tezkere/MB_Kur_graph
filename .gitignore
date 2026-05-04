@@ -1,0 +1,27 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Output files (user-generated)
+output/
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# User-specific
+*.user
+*.userosscache
+*.sln.docstates

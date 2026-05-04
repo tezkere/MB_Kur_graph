@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MB_Kur_graph")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a1fca4f784c1a76d015de66c5937823e6346722")]
 [assembly: System.Reflection.AssemblyProductAttribute("MB_Kur_graph")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MB_Kur_graph")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
